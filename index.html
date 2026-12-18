@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FariedEduCloud Storage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2>☁ FariedEduCloud</h2>
+            <p>Administrator Panel</p>
+            <h4>DAFTAR BUCKET</h4>
+            <div id="bucketList"></div>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div>
+                    <h1>Bucket Storage</h1>
+                    <p>Sistem Penyimpanan Dokumen Akademik</p>
+                </div>
+                <span>Administrator</span>
+            </header>
+
+            <section class="statistics">
+                <div class="stat"><p>Total Bucket</p><h2 id="totalBucket">5</h2></div>
+                <div class="stat"><p>Total File</p><h2 id="totalFile">0</h2></div>
+                <div class="stat"><p>Status</p><h2>Online</h2></div>
+            </section>
+
+            <section class="storage">
+                <div class="storage-header">
+                    <div>
+                        <h2 id="bucketTitle">Pilih Bucket</h2>
+                        <p id="bucketDescription">Kelola dokumen akademik.</p>
+                    </div>
+                    <button id="uploadFile">+ Upload File</button>
+                </div>
+
+                <input type="file" id="fileInput" multiple hidden>
+                <input type="text" id="searchInput" placeholder="Cari nama file...">
+                <div id="folderList"></div>
+                <div id="fileList">Silakan pilih bucket.</div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
